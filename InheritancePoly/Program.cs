@@ -39,14 +39,14 @@
         public void Display(params double[] args)
         {
             double sum = 0;
-            foreach (double i in args)
-            {
-                sum += i;
-            }
-            //for (int i = 0; i < args.Length; i++)
+            //foreach (double i in args)
             //{
-            //    sum += args[i];
+            //    sum += i;
             //}
+            for (int i = 0; i < args.Length; i++)
+            {
+                sum += args[i];
+            }
             Console.WriteLine($"SUM: {sum}");
         }
         static void Main(string[] args)
