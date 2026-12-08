@@ -1,6 +1,4 @@
-﻿using System.Numerics;
-
-namespace InheritancePoly
+﻿namespace InheritancePoly
 {
     internal class Matrix
     {
