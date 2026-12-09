@@ -5,6 +5,6 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-	  <StartupObject>InheritancePoly.MatrixPractice</StartupObject>
+	  <StartupObject>InheritancePoly.Car2</StartupObject>
   </PropertyGroup>
 </Project>
