@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="DailyLabPractice/DailyLabPractice.csproj" />
   <Project Path="InheritancePoly/InheritancePoly.csproj" Id="ccbd5cd6-0db3-48c4-ab6f-f788046c676d" />
+  <Project Path="InterfacePractice/InterfacePractice.csproj" Id="114180a0-c138-4762-91de-a4f2813d5e95" />
   <Project Path="OOPSLabPractice/OOPSLabPractice.csproj" Id="a23b40a9-09bd-4e39-b270-67d9929ace18" />
 </Solution>
