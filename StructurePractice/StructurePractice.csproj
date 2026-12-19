@@ -5,7 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-	  <StartupObject>StructurePractice.Rectangle</StartupObject>
+	  <StartupObject>StructurePractice.DisposeTest1</StartupObject>
   </PropertyGroup>
 
 </Project>
