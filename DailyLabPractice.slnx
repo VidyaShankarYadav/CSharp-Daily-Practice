@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="DailyLabPractice/DailyLabPractice.csproj" />
+  <Project Path="DeconstructorPractice/DeconstructorPractice.csproj" Id="be12ba11-c9e8-41fe-9f21-82720bad548c" />
   <Project Path="DisposePractice/DisposePractice.csproj" />
   <Project Path="EnumPractice/EnumPractice.csproj" Id="de48d8d3-4c00-43cb-98d4-699a5b66a615" />
   <Project Path="IndexersPractice/IndexersPractice.csproj" Id="a51ec391-e1c4-4b80-93e0-f987ebaeab2c" />
