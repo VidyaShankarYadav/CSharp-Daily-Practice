@@ -29,7 +29,6 @@
                     _Balance += value;
             }
         }
-
     }
     internal class TestAccount
     {

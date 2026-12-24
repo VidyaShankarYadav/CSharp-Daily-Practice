@@ -3,6 +3,7 @@
   <Project Path="DeconstructorPractice/DeconstructorPractice.csproj" Id="be12ba11-c9e8-41fe-9f21-82720bad548c" />
   <Project Path="DisposePractice/DisposePractice.csproj" />
   <Project Path="EnumPractice/EnumPractice.csproj" Id="de48d8d3-4c00-43cb-98d4-699a5b66a615" />
+  <Project Path="ExceptionHandlingPractice/ExceptionHandlingPractice.csproj" Id="bf1e0a27-fec5-4d0c-b679-4896bbe353f6" />
   <Project Path="IndexersPractice/IndexersPractice.csproj" Id="a51ec391-e1c4-4b80-93e0-f987ebaeab2c" />
   <Project Path="InheritancePoly/InheritancePolymorphismPractice.csproj" Id="ccbd5cd6-0db3-48c4-ab6f-f788046c676d" />
   <Project Path="InterfacePractice/InterfacePractice.csproj" Id="114180a0-c138-4762-91de-a4f2813d5e95" />
