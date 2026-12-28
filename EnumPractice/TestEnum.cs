@@ -14,7 +14,7 @@
             Ticket t = new Ticket();
             Console.WriteLine("default priority: " + t.Priority);
             Console.Write("enter your priority number: ");
-             int num = int.Parse(Console.ReadLine());
+            int num = int.Parse(Console.ReadLine());
             Console.WriteLine("priority: "+ (PriorityLevel)num);
 
         }

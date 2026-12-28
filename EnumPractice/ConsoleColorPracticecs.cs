@@ -2,7 +2,7 @@
 {
     internal class ConsoleColorPracticecs
     {
-        static void Main(string[] args)
+        static void Main()
         {
             Console.BackgroundColor = ConsoleColor.Cyan;
             Console.WriteLine("hello india");

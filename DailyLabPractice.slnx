@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="DailyLabPractice/DailyLabPractice.csproj" />
   <Project Path="DeconstructorPractice/DeconstructorPractice.csproj" Id="be12ba11-c9e8-41fe-9f21-82720bad548c" />
+  <Project Path="DelegateDemo/DelegateDemo.csproj" Id="13dac8e9-d162-4301-97a7-55c417aa6891" />
   <Project Path="DisposePractice/DisposePractice.csproj" />
   <Project Path="EnumPractice/EnumPractice.csproj" Id="de48d8d3-4c00-43cb-98d4-699a5b66a615" />
   <Project Path="ExceptionHandlingPractice/ExceptionHandlingPractice.csproj" Id="bf1e0a27-fec5-4d0c-b679-4896bbe353f6" />
