@@ -1,6 +1,6 @@
 ﻿namespace DelegateDemo
 {
-    public delegate int Calculator(int n);
+    //public delegate int Calculator(int n);
     internal class DelDemo2
     {
         public int Square(int n)

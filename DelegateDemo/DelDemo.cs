@@ -1,7 +1,7 @@
 ﻿namespace DelegateDemo
 {
-    public delegate void AddDelegate(int x, int y);
-    public delegate string SayDelegate(string Name);
+    //public delegate void AddDelegate(int x, int y);
+    //public delegate string SayDelegate(string Name);
     internal class DelDemo
     {
         public void Add(int a, int b)
@@ -15,8 +15,9 @@
         static void Main(string[] args)
         {
             DelDemo dd = new DelDemo();
-            AddDelegate ad = dd.Add;
-            ad(10, 20);
+            Calculator1 cd = dd.Add;  //dd.add becaus it is non static
+            cd(10, 20);
+
 
             SayDelegate sd = SayHello;
             Console.WriteLine(sd("aman"));
