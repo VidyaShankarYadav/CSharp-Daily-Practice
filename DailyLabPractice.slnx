@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Collections/Collections.csproj" Id="10e0510f-7ed7-4d8e-bf3b-736eb2d5a675" />
   <Project Path="DailyLabPractice/DailyLabPractice.csproj" />
   <Project Path="DeconstructorPractice/DeconstructorPractice.csproj" Id="be12ba11-c9e8-41fe-9f21-82720bad548c" />
   <Project Path="DelegateDemo/DelegateDemo.csproj" Id="13dac8e9-d162-4301-97a7-55c417aa6891" />
