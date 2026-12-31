@@ -15,7 +15,7 @@ namespace Collections
 
             s.Pop();
             foreach (object obj in s)
-                Console.Write(obj + " ");
+               Console.Write(obj + " ");
 
             Console.WriteLine(s.Pop());
 

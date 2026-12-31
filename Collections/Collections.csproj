@@ -5,7 +5,7 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-	  <StartupObject>Collections.StackDemo1</StartupObject>
+	  <StartupObject>Collections.HashTabeDemo</StartupObject>
   </PropertyGroup>
 
 </Project>
