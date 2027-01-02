@@ -32,7 +32,6 @@
             Console.WriteLine("\n");
             foreach (object item in al)
                 Console.Write(item + " ");
-
         }
     }
 }
